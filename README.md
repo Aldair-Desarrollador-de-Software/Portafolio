@@ -7,7 +7,7 @@
 Construyo sistemas y aplicaciones web con **Java, Spring Boot, React y PostgreSQL**,
 con APIs REST, automatización y buenas prácticas de seguridad.
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-ver_sitio-2f5bea?style=for-the-badge&logo=githubpages&logoColor=white)](https://aldair-desarrollador-de-software.github.io/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-ver_sitio-2f5bea?style=for-the-badge&logo=githubpages&logoColor=white)](https://aldair-desarrollador-de-software.github.io/Portafolio/)
 [![Correo](https://img.shields.io/badge/Correo-contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carrilloacostaaldair@gmail.com)
 [![YouTube](https://img.shields.io/badge/YouTube-canal-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@IngenieroDesoftware-m9e3e)
 
@@ -51,8 +51,15 @@ También he trabajado con C++, C#, PHP, Kotlin, Swift, Bootstrap, MariaDB, Odoo 
 | [Extracción de bases de datos SQL](https://github.com/Aldair-Desarrollador-de-Software/Extraccion-de-bases-de-datos-SQL) | Scripts para extraer y trabajar con datos de bases SQL. | Python · SQL |
 | [Bloc de notas](https://github.com/Aldair-Desarrollador-de-Software/Block-Notas) | Aplicación de notas en el navegador. | JavaScript |
 
-➡️ Más en mi [portafolio](https://aldair-desarrollador-de-software.github.io/) y en [mis repositorios](https://github.com/Aldair-Desarrollador-de-Software?tab=repositories).
+➡️ Más en mi [portafolio](https://aldair-desarrollador-de-software.github.io/Portafolio/) y en [mis repositorios](https://github.com/Aldair-Desarrollador-de-Software?tab=repositories).
 
+## 📬 Contacto
+
+- ✉️ carrilloacostaaldair@gmail.com
+- 🌐 [Portafolio](https://aldair-desarrollador-de-software.github.io/Portafolio/)
+- ▶️ [YouTube](https://youtube.com/@IngenieroDesoftware-m9e3e)
+
+---
 
 <div align="center">
 
