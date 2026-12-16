@@ -53,13 +53,6 @@ También he trabajado con C++, C#, PHP, Kotlin, Swift, Bootstrap, MariaDB, Odoo 
 
 ➡️ Más en mi [portafolio](https://aldair-desarrollador-de-software.github.io/) y en [mis repositorios](https://github.com/Aldair-Desarrollador-de-Software?tab=repositories).
 
-## 📬 Contacto
-
-- ✉️ carrilloacostaaldair@gmail.com
-- 🌐 [Portafolio](https://aldair-desarrollador-de-software.github.io/)
-- ▶️ [YouTube](https://youtube.com/@IngenieroDesoftware-m9e3e)
-
----
 
 <div align="center">
 
