@@ -9,14 +9,16 @@ export function Seccion({ id, titulo, children }) {
 
 export function Proyectos({ proyectos }) {
   return (
-    <Seccion id="proyectos" titulo="Proyectos">
+    <Seccion id="proyectos" titulo="Proyectos destacados">
       <ul className="proyectos">
         {proyectos.map((p) => (
           <li key={p.nombre} className={p.destacado ? "proyecto dest" : "proyecto"}>
             <a href={p.repo} target="_blank" rel="noreferrer">
+              {p.destacado && <span className="insignia">Proyecto principal</span>}
               <h3>{p.nombre}</h3>
               <p>{p.desc}</p>
               <ul className="chips" aria-label="Tecnologías">{p.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+              <span className="ver">Ver código en GitHub</span>
             </a>
           </li>
         ))}
@@ -27,12 +29,12 @@ export function Proyectos({ proyectos }) {
 
 export function Stack({ stack }) {
   return (
-    <Seccion id="stack" titulo="Stack">
+    <Seccion id="stack" titulo="Stack tecnológico">
       <dl className="stack">
         {Object.entries(stack).map(([grupo, techs]) => (
           <div key={grupo}>
             <dt>{grupo}</dt>
-            <dd>{techs.join(", ")}</dd>
+            <dd><ul className="chips">{techs.map((t) => <li key={t}>{t}</li>)}</ul></dd>
           </div>
         ))}
       </dl>
