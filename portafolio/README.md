@@ -6,7 +6,8 @@ Portafolio personal hecho con **React + Vite** y publicado automáticamente en *
 
 ## Características
 
-- Diseño minimalista, responsivo, con modo claro y oscuro.
+- Diseño minimalista y responsivo con React 19, Vite, CSS moderno (oklch, light-dark, View Transitions) y tipografía Geist autoalojada.
+- Modo claro y oscuro que respeta el sistema, accesible por teclado y con movimiento reducido.
 - Todo el contenido se edita en un solo archivo: [`src/data.js`](src/data.js).
 - Sección de repositorios que se actualiza sola con la API pública de GitHub.
 - Despliegue automático en cada `git push` a `main`.
