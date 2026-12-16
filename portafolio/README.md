@@ -2,7 +2,7 @@
 
 Portafolio personal hecho con **React + Vite** y publicado automáticamente en **GitHub Pages** con **GitHub Actions**.
 
-🔗 **Sitio en vivo:** https://aldair-desarrollador-de-software.github.io/
+🔗 **Sitio en vivo:** https://aldair-desarrollador-de-software.github.io/Portafolio/
 
 ## Características
 
