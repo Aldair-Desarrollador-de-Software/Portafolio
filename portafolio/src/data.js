@@ -72,6 +72,8 @@ export const formacion = [
 ];
 
 export const experiencia = [
+  { t: "Trainee de subgerente · Tiendas Tres B", f: "May 2026 – Dic 2026", d: "Programa de formación para subgerente de tienda." },
+  { t: "Vendedor · Elektra", f: "Jul 2025 – Ago 2025", d: "Ventas y atención al cliente." },
   { t: "Repartidor · Coca-Cola FEMSA", f: "May 2024 – Mar 2025", d: "Reparto por ruta y atención a clientes." },
   { t: "Cajero · Soriana", f: "Dic 2021 – Ago 2022", d: "Manejo de efectivo y cobro en punto de venta." },
 ];
