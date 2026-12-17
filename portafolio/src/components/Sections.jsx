@@ -7,22 +7,32 @@ export function Seccion({ id, titulo, children }) {
   );
 }
 
-export function Proyectos({ proyectos }) {
+const fecha = new Intl.DateTimeFormat("es-MX", { month: "short", year: "numeric" });
+
+export function Proyectos({ proyectos, automatico }) {
   return (
     <Seccion id="proyectos" titulo="Proyectos destacados">
       <ul className="proyectos">
         {proyectos.map((p) => (
-          <li key={p.nombre} className={p.destacado ? "proyecto dest" : "proyecto"}>
-            <a href={p.repo} target="_blank" rel="noreferrer">
-              {p.destacado && <span className="insignia">Proyecto principal</span>}
-              <h3>{p.nombre}</h3>
-              <p>{p.desc}</p>
-              <ul className="chips" aria-label="Tecnologías">{p.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+          <li key={p.id} className={p.destacado ? "proyecto dest" : "proyecto"}>
+            {p.destacado && <span className="insignia">Proyecto principal</span>}
+            <h3><a href={p.repo} target="_blank" rel="noreferrer">{p.nombre}</a></h3>
+            <p>{p.desc}</p>
+            <ul className="chips" aria-label="Tecnologías">{p.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+            <div className="pie-p">
               <span className="ver">Ver código en GitHub</span>
-            </a>
+              {p.demo && <a className="demo" href={p.demo} target="_blank" rel="noreferrer">Ver demo</a>}
+              {(p.estrellas > 0 || p.actualizado) && (
+                <span className="meta">
+                  {p.estrellas > 0 && <>★ {p.estrellas}{p.actualizado ? " · " : ""}</>}
+                  {p.actualizado && <>Actualizado {fecha.format(new Date(p.actualizado))}</>}
+                </span>
+              )}
+            </div>
           </li>
         ))}
       </ul>
+      {automatico && <p className="nota">Esta selección se actualiza sola con mis mejores repositorios de GitHub.</p>}
     </Seccion>
   );
 }
@@ -81,14 +91,13 @@ export function Repos({ repos, total, perfil }) {
 }
 
 export function Contacto({ perfil }) {
-  const asunto = encodeURIComponent("Oportunidad de desarrollador fullstack");
   return (
     <Seccion id="contacto" titulo="Contacto">
-      <p className="contacto-t">¿Tienes una vacante fullstack? Conversemos.</p>
-      <a className="correo" href={`mailto:${perfil.correo}?subject=${asunto}`}>{perfil.correo}</a>
+      <p className="contacto-t">¿Tienes una vacante fullstack? Mira cómo trabajo.</p>
+      <a className="canal" href={perfil.youtube} target="_blank" rel="noreferrer">YouTube {perfil.canal}</a>
       <p className="contacto-s">
-        También en <a href={perfil.github} target="_blank" rel="noreferrer">GitHub</a> y{" "}
-        <a href={perfil.youtube} target="_blank" rel="noreferrer">YouTube</a>. Comparto código y pruebas técnicas cuando las necesites.
+        Ahí comparto lo que construyo y aprendo. Mi código está en{" "}
+        <a href={perfil.github} target="_blank" rel="noreferrer">GitHub</a>, y puedo mostrar pruebas técnicas cuando las necesites.
       </p>
     </Seccion>
   );

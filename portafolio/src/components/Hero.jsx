@@ -9,8 +9,9 @@ export default function Hero({ perfil, stack }) {
         <p className="rol">{perfil.rol}</p>
         <p className="lead">{perfil.resumen}</p>
         <div className="acciones">
-          <a className="btn btn-p" href="#contacto">Escríbeme</a>
-          <a className="btn" href={perfil.github} target="_blank" rel="noreferrer">Ver GitHub</a>
+          <a className="btn btn-p" href="#proyectos">Ver proyectos</a>
+          <a className="btn" href={perfil.github} target="_blank" rel="noreferrer">GitHub</a>
+          <a className="btn" href={perfil.youtube} target="_blank" rel="noreferrer">YouTube</a>
         </div>
       </div>
 

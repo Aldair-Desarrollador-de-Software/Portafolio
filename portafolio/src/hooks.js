@@ -25,21 +25,51 @@ export function useTema() {
   return [oscuro, alternar];
 }
 
-/** Repositorios públicos (sin forks) desde la API de GitHub. Falla en silencio. */
-export function useRepos(usuario, excluir = []) {
-  const [estado, setEstado] = useState({ repos: [], total: null });
+/** Repositorios públicos del usuario desde la API de GitHub, con caché de 30 min en la sesión. */
+const TTL = 30 * 60 * 1000;
+
+export function useRepos(usuario) {
+  const [estado, setEstado] = useState({ repos: [], total: 0, listo: false, error: false });
 
   useEffect(() => {
     const ctrl = new AbortController();
-    fetch(`https://api.github.com/users/${usuario}/repos?per_page=100&sort=updated`, { signal: ctrl.signal })
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
+    const clave = `repos:${usuario}`;
+
+    try {
+      const c = JSON.parse(sessionStorage.getItem(clave));
+      if (c && Date.now() - c.t < TTL) {
+        setEstado({ repos: c.d, total: c.d.length, listo: true, error: false });
+        return;
+      }
+    } catch { /* sin caché */ }
+
+    fetch(`https://api.github.com/users/${usuario}/repos?per_page=100&sort=pushed`, { signal: ctrl.signal })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("api"))))
       .then((d) => {
-        const propios = d.filter((r) => !r.fork && !excluir.includes(r.name));
-        setEstado({ repos: propios.slice(0, 8), total: d.length });
+        const repos = d.map((r) => ({
+          name: r.name,
+          url: r.html_url,
+          descripcion: r.description,
+          homepage: r.homepage,
+          lenguaje: r.language,
+          temas: r.topics ?? [],
+          estrellas: r.stargazers_count,
+          forks: r.forks_count,
+          tamano: r.size,
+          actualizado: r.pushed_at,
+          fork: r.fork,
+          archivado: r.archived,
+          deshabilitado: r.disabled,
+          licencia: Boolean(r.license),
+        }));
+        try { sessionStorage.setItem(clave, JSON.stringify({ t: Date.now(), d: repos })); } catch { /* sin almacenamiento */ }
+        setEstado({ repos, total: repos.length, listo: true, error: false });
       })
-      .catch(() => {});
+      .catch((e) => {
+        if (e.name !== "AbortError") setEstado({ repos: [], total: 0, listo: true, error: true });
+      });
+
     return () => ctrl.abort();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [usuario]);
 
   return estado;

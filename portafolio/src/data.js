@@ -7,10 +7,9 @@ export const perfil = {
   titulo: "Ingeniero en Software y Sistemas Computacionales · UNID",
   resumen:
     "Desarrollo sistemas y aplicaciones web de gestión, facturación y votación con APIs REST, bases de datos y buenas prácticas de seguridad. Busco mi oportunidad como desarrollador fullstack para crecer en un equipo de producto.",
-  correo: "carrilloacostaaldair@gmail.com",
   github: "https://github.com/Aldair-Desarrollador-de-Software",
-  youtube: "https://youtube.com/@IngenieroDesoftware-m9e3e",
-  repoVentas: "https://github.com/Aldair-Desarrollador-de-Software/Sistema-de-ventas-java",
+  youtube: "https://www.youtube.com/@IngenieroDesoftware-m9e3e",
+  canal: "@IngenieroDesoftware-m9e3e",
 };
 
 export const stack = {
@@ -22,45 +21,48 @@ export const stack = {
   "Móvil": ["Kotlin", "Swift"],
 };
 
-export const proyectos = [
-  {
+/**
+ * PROYECTOS DESTACADOS: se eligen solos desde tu GitHub (ver src/destacados.js).
+ * Cada vez que subas un repositorio bueno, aparece aquí sin tocar el código.
+ */
+export const seleccion = {
+  // Siempre aparecen y van primero (el primero es el "Proyecto principal").
+  fijados: ["Sistema-de-ventas-java"],
+  // Repositorios que nunca se muestran como proyecto.
+  excluir: ["Portafolio", "Aldair-Desarrollador-de-Software.github.io"],
+  // Máximo de proyectos en la sección.
+  max: 6,
+  // Puntaje mínimo para entrar solo. Súbelo para ser más exigente, bájalo para ser más flexible.
+  puntajeMinimo: 16,
+};
+
+/**
+ * Textos a mano (opcionales) para repos concretos: si el repo sale elegido, usa esta
+ * descripción y estas etiquetas en vez de las de GitHub. También son el respaldo
+ * si la API de GitHub no responde.
+ */
+export const curados = {
+  "Sistema-de-ventas-java": {
     nombre: "Sistema de ventas e inventario",
     desc: "Aplicación fullstack para dar de alta productos, controlar inventario y registrar ventas. Descuenta stock en una transacción y usa bloqueo pesimista para evitar sobreventa.",
     tags: ["Java 17", "Spring Boot", "PostgreSQL", "React", "Docker", "GitHub Actions"],
-    repo: "https://github.com/Aldair-Desarrollador-de-Software/Sistema-de-ventas-java",
-    destacado: true,
   },
-  {
+  "Pokemon-react": {
     nombre: "Pokémon React",
     desc: "Aplicación web en React que consume una API pública de Pokémon.",
     tags: ["React", "JavaScript", "API REST"],
-    repo: "https://github.com/Aldair-Desarrollador-de-Software/Pokemon-react",
   },
-  {
+  "Extraccion-de-bases-de-datos-SQL": {
     nombre: "Extracción de bases de datos SQL",
     desc: "Scripts en Python para extraer y trabajar con datos de bases de datos SQL.",
     tags: ["Python", "SQL", "Automatización"],
-    repo: "https://github.com/Aldair-Desarrollador-de-Software/Extraccion-de-bases-de-datos-SQL",
   },
-  {
+  "Block-Notas": {
     nombre: "Bloc de notas",
     desc: "Aplicación de notas hecha con JavaScript.",
     tags: ["JavaScript", "DOM"],
-    repo: "https://github.com/Aldair-Desarrollador-de-Software/Block-Notas",
   },
-  {
-    nombre: "Login",
-    desc: "Pantalla de inicio de sesión con HTML y CSS.",
-    tags: ["HTML", "CSS"],
-    repo: "https://github.com/Aldair-Desarrollador-de-Software/Login",
-  },
-  {
-    nombre: "Juego de dados",
-    desc: "Juego interactivo de dados para el navegador.",
-    tags: ["HTML", "JavaScript"],
-    repo: "https://github.com/Aldair-Desarrollador-de-Software/Juego-de-dados",
-  },
-];
+};
 
 export const formacion = [
   { t: "Ingeniería en Software y Sistemas Computacionales", d: "Universidad Interamericana para el Desarrollo (UNID)" },
@@ -70,7 +72,6 @@ export const formacion = [
 ];
 
 export const experiencia = [
-  { t: "Vendedor · Elektra", f: "2025", d: "Ventas y atención al cliente." },
-  { t: "Repartidor · Coca-Cola FEMSA", f: "2023 – 2024", d: "Reparto por ruta." },
-  { t: "Cajero · Soriana", f: "2021 – 2022", d: "Manejo de efectivo y cobro en punto de venta." },
+  { t: "Repartidor · Coca-Cola FEMSA", f: "May 2024 – Mar 2025", d: "Reparto por ruta y atención a clientes." },
+  { t: "Cajero · Soriana", f: "Dic 2021 – Ago 2022", d: "Manejo de efectivo y cobro en punto de venta." },
 ];

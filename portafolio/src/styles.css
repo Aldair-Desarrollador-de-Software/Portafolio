@@ -72,16 +72,23 @@ h1 { font-size: clamp(2.5rem, 6.5vw, 4.5rem); line-height: 1.02; letter-spacing:
 
 /* Proyectos: tarjetas con jerarquía */
 .proyectos { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem; }
-.proyecto a { display: flex; flex-direction: column; gap: .6rem; height: 100%; padding: 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--sombra); text-decoration: none; transition: border-color .2s, transform .2s; }
-.proyecto a:hover { border-color: var(--acc); transform: translateY(-2px); }
+.proyecto { position: relative; display: flex; flex-direction: column; gap: .6rem; padding: 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--sombra); transition: border-color .2s, transform .2s; }
+.proyecto:hover { border-color: var(--acc); transform: translateY(-2px); }
+.proyecto:has(h3 a:focus-visible) { outline: 2px solid var(--acc); outline-offset: 3px; }
+.proyecto h3 a { text-decoration: none; }
+.proyecto h3 a:focus-visible { outline: none; }
+.proyecto h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r); }
 .proyecto h3 { font-size: 1.1rem; letter-spacing: -.02em; font-weight: 620; }
 .proyecto p { color: var(--mut); font-size: .95rem; text-wrap: pretty; }
 .proyecto .chips { margin-top: auto; padding-top: .5rem; }
+.pie-p { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.1rem; }
+.demo { position: relative; z-index: 1; color: var(--acc); font-size: .9rem; font-weight: 560; }
+.meta { margin-left: auto; color: var(--mut); font-size: .85rem; }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
 .chips li { font-size: .78rem; padding: .15rem .6rem; background: var(--acc-bg); color: var(--acc); border-radius: 999px; font-weight: 520; }
 .ver { color: var(--acc); font-size: .9rem; font-weight: 560; }
 .proyecto.dest { grid-column: 1 / -1; }
-.proyecto.dest a { border-color: var(--acc); padding: 2rem; }
+.proyecto.dest { border-color: var(--acc); padding: 2rem; }
 .proyecto.dest h3 { font-size: 1.5rem; letter-spacing: -.03em; }
 .proyecto.dest p { font-size: 1.05rem; max-width: 46rem; }
 .insignia { align-self: start; font-size: .78rem; font-weight: 600; color: var(--bg); background: var(--acc); padding: .1rem .65rem; border-radius: 999px; }
@@ -110,8 +117,8 @@ h1 { font-size: clamp(2.5rem, 6.5vw, 4.5rem); line-height: 1.02; letter-spacing:
 
 /* Contacto */
 .contacto-t { color: var(--mut); font-size: 1.1rem; }
-.correo { display: inline-block; margin-block: .5rem 1.25rem; font-size: clamp(1.4rem, 4.5vw, 2.6rem); font-weight: 650; letter-spacing: -.035em; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .3em; text-decoration-thickness: 2px; overflow-wrap: anywhere; transition: text-decoration-color .2s; }
-.correo:hover { text-decoration-color: var(--acc); }
+.canal { display: inline-block; margin-block: .5rem 1.25rem; font-size: clamp(1.4rem, 4.5vw, 2.6rem); font-weight: 650; letter-spacing: -.035em; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .3em; text-decoration-thickness: 2px; overflow-wrap: anywhere; transition: text-decoration-color .2s; }
+.canal:hover { text-decoration-color: var(--acc); }
 .contacto-s { color: var(--mut); max-width: 34rem; }
 .contacto-s a { color: var(--fg); }
 

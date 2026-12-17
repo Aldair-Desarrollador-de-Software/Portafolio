@@ -8,8 +8,7 @@ Construyo sistemas y aplicaciones web con **Java, Spring Boot, React y PostgreSQ
 con APIs REST, automatización y buenas prácticas de seguridad.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-ver_sitio-2f5bea?style=for-the-badge&logo=githubpages&logoColor=white)](https://aldair-desarrollador-de-software.github.io/Portafolio/)
-[![Correo](https://img.shields.io/badge/Correo-contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carrilloacostaaldair@gmail.com)
-[![YouTube](https://img.shields.io/badge/YouTube-canal-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@IngenieroDesoftware-m9e3e)
+[![YouTube](https://img.shields.io/badge/YouTube-canal-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@IngenieroDesoftware-m9e3e)
 
 </div>
 
@@ -56,7 +55,7 @@ También he trabajado con C++, C#, PHP, Kotlin, Swift, Bootstrap, MariaDB, Odoo 
 ## 📬 Contacto
 
 - 🌐 [Portafolio](https://aldair-desarrollador-de-software.github.io/Portafolio/)
-- ▶️ [YouTube](https://youtube.com/@IngenieroDesoftware-m9e3e)
+- ▶️ [YouTube](https://www.youtube.com/@IngenieroDesoftware-m9e3e)
 
 ---
 
